@@ -33887,9 +33887,9 @@
     {
         "name": "Utilities",
         "ticker": "XLU",
-        "score": NaN,
-        "momentum": NaN,
-        "status": "Lagging",
+        "score": 107.8,
+        "momentum": 101.1,
+        "status": "Leading",
         "breadth": 93.3,
         "setups": 1,
         "extended": 0,
@@ -37625,8 +37625,29 @@
                 "dist_52w": -4.2
             }
         ],
-        "trail": [],
-        "change": NaN
+        "trail": [
+            {
+                "x": 105.0,
+                "y": 98.88
+            },
+            {
+                "x": 104.93,
+                "y": 98.84
+            },
+            {
+                "x": 106.43,
+                "y": 100.08
+            },
+            {
+                "x": 106.74,
+                "y": 100.25
+            },
+            {
+                "x": 107.76,
+                "y": 101.05
+            }
+        ],
+        "change": -0.54
     },
     {
         "name": "Materials",
