@@ -30122,9 +30122,9 @@
     {
         "name": "Real Estate",
         "ticker": "XLRE",
-        "score": 106.1,
-        "momentum": 101.2,
-        "status": "Leading",
+        "score": NaN,
+        "momentum": NaN,
+        "status": "Lagging",
         "breadth": 90.0,
         "setups": 6,
         "extended": 0,
@@ -33860,29 +33860,8 @@
                 "dist_52w": -4.2
             }
         ],
-        "trail": [
-            {
-                "x": 103.84,
-                "y": 98.96
-            },
-            {
-                "x": 102.67,
-                "y": 98.0
-            },
-            {
-                "x": 103.24,
-                "y": 98.6
-            },
-            {
-                "x": 103.42,
-                "y": 98.85
-            },
-            {
-                "x": 106.08,
-                "y": 101.24
-            }
-        ],
-        "change": 1.07
+        "trail": [],
+        "change": NaN
     },
     {
         "name": "Utilities",
