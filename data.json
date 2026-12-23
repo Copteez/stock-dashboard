@@ -2,9 +2,9 @@
     {
         "name": "Information Technology",
         "ticker": "XLK",
-        "score": 96.6,
-        "momentum": 103.0,
-        "status": "Improving",
+        "score": NaN,
+        "momentum": NaN,
+        "status": "Lagging",
         "breadth": 52.6,
         "setups": 6,
         "extended": 11,
@@ -3762,14 +3762,14 @@
                 "y": 102.95
             }
         ],
-        "change": 0.34
+        "change": NaN
     },
     {
         "name": "Health Care",
         "ticker": "XLV",
-        "score": 104.8,
-        "momentum": 96.2,
-        "status": "Weakening",
+        "score": NaN,
+        "momentum": NaN,
+        "status": "Lagging",
         "breadth": 54.2,
         "setups": 11,
         "extended": 0,
@@ -7527,14 +7527,14 @@
                 "y": 96.2
             }
         ],
-        "change": 0.41
+        "change": NaN
     },
     {
         "name": "Financials",
         "ticker": "XLF",
-        "score": 100.6,
-        "momentum": 98.2,
-        "status": "Weakening",
+        "score": NaN,
+        "momentum": NaN,
+        "status": "Lagging",
         "breadth": 26.0,
         "setups": 5,
         "extended": 1,
@@ -11292,14 +11292,14 @@
                 "y": 98.18
             }
         ],
-        "change": 0.46
+        "change": NaN
     },
     {
         "name": "Consumer Discretionary",
         "ticker": "XLY",
-        "score": 104.6,
-        "momentum": 98.5,
-        "status": "Weakening",
+        "score": NaN,
+        "momentum": NaN,
+        "status": "Lagging",
         "breadth": 37.5,
         "setups": 3,
         "extended": 1,
@@ -13540,7 +13540,7 @@
                 "close": 365.79,
                 "rs_score": 108.5,
                 "change_1d": -0.68,
-                "dist_52w": -12.5
+                "dist_52w": -12.2
             },
             {
                 "symbol": "DRI",
@@ -15057,14 +15057,14 @@
                 "y": 98.51
             }
         ],
-        "change": 0.12
+        "change": NaN
     },
     {
         "name": "Communication Services",
         "ticker": "XLC",
-        "score": 108.3,
-        "momentum": 100.8,
-        "status": "Leading",
+        "score": NaN,
+        "momentum": NaN,
+        "status": "Lagging",
         "breadth": 77.3,
         "setups": 1,
         "extended": 2,
@@ -15440,7 +15440,7 @@
                 "close": 496.16,
                 "rs_score": 138.8,
                 "change_1d": 0.91,
-                "dist_52w": -32.4
+                "dist_52w": -31.9
             },
             {
                 "symbol": "CHTR",
@@ -18822,14 +18822,14 @@
                 "y": 100.76
             }
         ],
-        "change": 1.42
+        "change": NaN
     },
     {
         "name": "Industrials",
         "ticker": "XLI",
-        "score": 100.5,
-        "momentum": 99.3,
-        "status": "Weakening",
+        "score": NaN,
+        "momentum": NaN,
+        "status": "Lagging",
         "breadth": 50.6,
         "setups": 15,
         "extended": 1,
@@ -22565,29 +22565,8 @@
                 "dist_52w": -28.9
             }
         ],
-        "trail": [
-            {
-                "x": 101.67,
-                "y": 99.88
-            },
-            {
-                "x": 101.23,
-                "y": 99.46
-            },
-            {
-                "x": 100.23,
-                "y": 98.66
-            },
-            {
-                "x": 100.24,
-                "y": 98.92
-            },
-            {
-                "x": 100.53,
-                "y": 99.3
-            }
-        ],
-        "change": 0.79
+        "trail": [],
+        "change": NaN
     },
     {
         "name": "Consumer Staples",
@@ -26330,14 +26309,35 @@
                 "dist_52w": -16.4
             }
         ],
-        "trail": [],
+        "trail": [
+            {
+                "x": 111.08,
+                "y": 100.24
+            },
+            {
+                "x": 109.54,
+                "y": 98.82
+            },
+            {
+                "x": 106.35,
+                "y": 96.18
+            },
+            {
+                "x": 106.11,
+                "y": 96.44
+            },
+            {
+                "x": 104.29,
+                "y": 95.49
+            }
+        ],
         "change": NaN
     },
     {
         "name": "Energy",
         "ticker": "XLE",
-        "score": 99.2,
-        "momentum": 98.7,
+        "score": NaN,
+        "momentum": NaN,
         "status": "Lagging",
         "breadth": 19.0,
         "setups": 1,
@@ -30096,14 +30096,14 @@
                 "y": 98.7
             }
         ],
-        "change": 1.51
+        "change": NaN
     },
     {
         "name": "Real Estate",
         "ticker": "XLRE",
-        "score": 105.1,
-        "momentum": 98.1,
-        "status": "Weakening",
+        "score": NaN,
+        "momentum": NaN,
+        "status": "Lagging",
         "breadth": 63.3,
         "setups": 7,
         "extended": 0,
@@ -33861,14 +33861,14 @@
                 "y": 98.07
             }
         ],
-        "change": 0.15
+        "change": NaN
     },
     {
         "name": "Utilities",
         "ticker": "XLU",
-        "score": 104.2,
-        "momentum": 98.3,
-        "status": "Weakening",
+        "score": NaN,
+        "momentum": NaN,
+        "status": "Lagging",
         "breadth": 26.7,
         "setups": 2,
         "extended": 0,
@@ -37626,13 +37626,13 @@
                 "y": 98.27
             }
         ],
-        "change": 0.52
+        "change": NaN
     },
     {
         "name": "Materials",
         "ticker": "XLB",
-        "score": 98.9,
-        "momentum": 96.8,
+        "score": NaN,
+        "momentum": NaN,
         "status": "Lagging",
         "breadth": 20.8,
         "setups": 2,
@@ -41391,6 +41391,6 @@
                 "y": 96.77
             }
         ],
-        "change": 0.6
+        "change": NaN
     }
 ]
